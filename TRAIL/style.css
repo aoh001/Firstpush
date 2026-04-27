@@ -1,0 +1,79 @@
+.Navbar{
+    background-color: black;
+    /* justify-content: space-between; */
+    display: flex;
+    align-items: center;
+    width: 100;
+}
+*{
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+.image{
+    width: 200px;
+}
+
+ul a {
+    list-style: none;
+    text-decoration: none;  
+    color: white;
+}
+ul {
+    display: flex;
+     gap: 30px;
+     margin-left: 50px;
+}
+.btns {
+    display: flex;
+    gap: 30px;
+    margin-left: 200px;
+}
+button {
+    background-color: black;
+    border: none;
+    text-decoration: none;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
+
+.btn1 :hover {
+    background-color: rgb(243, 170, 252);
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+
+.btn2 :hover {
+    background-color: rgb(243, 170, 252);
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.BUT a{
+    margin-left: 30px 
+}
+.BUT{
+    background-color: blue
+}
+.BUT{
+    padding: 34px;
+    margin-left: 230px;
+}
+.overall{
+    margin-left: 70px;
+    display: flex;
+    gap: 30px;
+}
+
+.btn2 {
+    width: 50px;
+}
